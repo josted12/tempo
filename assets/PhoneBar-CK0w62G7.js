@@ -1,0 +1,11 @@
+import{g as p,j as e}from"./index-CaixODwo.js";/**
+ * @license lucide-react v0.460.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const u=p("CalendarPlus",[["path",{d:"M8 2v4",key:"1cmpym"}],["path",{d:"M16 2v4",key:"4m81vk"}],["path",{d:"M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8",key:"3spt84"}],["path",{d:"M3 10h18",key:"8toen8"}],["path",{d:"M16 19h6",key:"xwg31i"}],["path",{d:"M19 16v6",key:"tddt3s"}]]);/**
+ * @license lucide-react v0.460.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const b=p("House",[["path",{d:"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8",key:"5wwlr5"}],["path",{d:"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",key:"1d0kgt"}]]);function f({items:t,current:s,onPick:r,small:n=!1}){const x=Math.max(0,t.findIndex(a=>a.id===s));return e.jsx("div",{className:`border-t border-border bg-[#0a0e16f2] backdrop-blur ${n?"px-1 pb-4 pt-1":"px-2 pb-[max(env(safe-area-inset-bottom),8px)] pt-2 max-[359px]:px-1"}`,children:e.jsxs("div",{className:"relative grid",style:{gridTemplateColumns:`repeat(${t.length}, minmax(0, 1fr))`},children:[e.jsx("span",{"aria-hidden":!0,className:"pointer-events-none absolute inset-y-0 left-0 px-px transition-transform duration-300 ease-out motion-reduce:transition-none",style:{width:`${100/t.length}%`,transform:`translateX(${x*100}%)`},children:e.jsx("span",{className:`block h-full bg-accent-bg ${n?"rounded-xl":"rounded-2xl"}`})}),t.map(({id:a,label:i,icon:c,badge:m})=>{const o=a===s,l=`relative flex min-w-0 flex-col items-center transition-colors duration-200 ${n?"gap-0.5 py-1 text-[8px]":"gap-1 py-1.5 text-[10px] max-[359px]:text-[9px] max-[359px]:tracking-[-0.01em]"} ${o?"font-semibold text-accent":"text-muted"}`,d=e.jsxs(e.Fragment,{children:[e.jsxs("span",{className:"relative flex items-center justify-center",children:[e.jsx(c,{size:n?14:21}),m]}),e.jsx("span",{className:"max-w-full truncate",children:i})]});return r?e.jsx("button",{type:"button","data-bar":a,"aria-current":o?"page":void 0,onClick:()=>r(a),className:`${l} rounded-2xl`,children:d},a):e.jsx("span",{className:l,children:d},a)})]})})}export{u as C,b as H,f as P};
